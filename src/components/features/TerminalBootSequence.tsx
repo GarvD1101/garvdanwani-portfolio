@@ -68,7 +68,7 @@ export function TerminalBootSequence() {
         <div className="pt-4 mt-4 border-t border-gray-900 flex flex-wrap items-center gap-2 text-[11px]">
           <span className="text-gray-500 select-none">QUICK_EXEC:</span>
           <button
-            onClick={() => copyQuickCommand("curl -s https://garvdanwani.dev/resume")}
+            onClick={() => copyQuickCommand("curl -s https://www.garvdanwani.com/Garv_Danwani-Resume.pdf")}
             className="px-2 py-0.5 border border-gray-800 bg-[#080808] text-gray-300 hover:text-[#FF7E00] hover:border-[#FF7E00] transition-colors"
           >
             $ curl resume

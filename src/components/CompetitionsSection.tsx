@@ -11,7 +11,7 @@ const COMPETITIONS = [
   },
   {
     title: "Smart India Hackathon (SIH 2024)",
-    meta: "National Level Participant",
+    meta: "Participated",
     description: "Built scalable computational solutions addressing complex real-world challenges in healthcare and education.",
   },
   {
@@ -21,8 +21,8 @@ const COMPETITIONS = [
   },
   {
     title: "Design & Marketing Head · Manan Club, GNIOT",
-    meta: "Technical Leadership & Branding",
-    description: "Led branding, visual communications, and marketing strategy for technical hackathons and student engineering initiatives.",
+    meta: "Design & Marketing Leadership",
+    description: "Led branding, visual communications, and marketing strategy for college events and student initiatives.",
   },
 ];
 

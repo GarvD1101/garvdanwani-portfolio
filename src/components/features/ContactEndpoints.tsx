@@ -93,7 +93,7 @@ export function ContactEndpoints() {
             </div>
             <div className="flex items-center gap-2">
               <a
-                href="/resume.pdf"
+                href="/Garv_Danwani-Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-3 py-1 bg-[#121004] border border-[#FF7E00] text-[#FF7E00] font-bold hover:bg-[#FF7E00] hover:text-black transition-colors text-xs flex items-center gap-1.5"
@@ -101,8 +101,8 @@ export function ContactEndpoints() {
                 <span>VIEW_RESUME [PDF] ↗</span>
               </a>
               <a
-                href="/resume.pdf"
-                download="Garv_Danwani_Resume.pdf"
+                href="/Garv_Danwani-Resume.pdf"
+                download="Garv_Danwani-Resume.pdf"
                 className="px-3 py-1 bg-black border border-gray-800 text-gray-400 hover:text-white hover:border-gray-600 transition-colors text-xs"
               >
                 DOWNLOAD

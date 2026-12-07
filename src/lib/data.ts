@@ -131,7 +131,7 @@ export const PROJECTS: Project[] = [
     status: "PRODUCTION_ACTIVE",
     statusText: "[PRODUCTION // 4_VERTICALS_LIVE]",
     category: "Real-Time Telephony & Multi-Vertical Voice AI",
-    timeframe: "2025 - Present",
+    timeframe: "Jan 2026 - Present",
     summary:
       "We built Project 21 as a real-time, multilingual conversational voice agent platform engineered for production deployment across multiple industry verticals — healthcare (maternal IVR and hospital appointment booking), hospitality (hotel reservations), corporate health (employee wellness checkups), and real estate (CRM lead capture and site visit scheduling). The platform operates over standard 2G/feature-phone PSTN telephony via dual gateways (PSTN IVR trunks) and WhatsApp API channels, communicating fluidly across 12 Indian languages under a strict sub-2.0s conversational Time-To-First-Audio (TTFA) latency constraint, zero transactional hallucination tolerance, and resilient audio processing for low-bitrate 8kHz carrier streams.",
     metrics: [
@@ -573,7 +573,7 @@ export const TECH_STACK: StackCategory[] = [
       { tool: "Python", description: "Core AI/ML pipelines, signal processing, FastAPI async APIs", flag: "Primary tool" },
       { tool: "TypeScript", description: "Next.js App Router, strict types, real-time client state", flag: "Primary tool" },
       { tool: "SQL", description: "Relational modeling, query optimization, high-throughput indexes", flag: "Primary tool" },
-      { tool: "C++ (Basic)", description: "Low-level signal compute & CUDA kernel understanding", flag: "Comfortable" },
+      { tool: "C++ (Basic)", description: "Foundational C/C++ programming, pointers, and data structures", flag: "Comfortable" },
     ],
   },
   {
@@ -592,7 +592,7 @@ export const TECH_STACK: StackCategory[] = [
     category: "Inference Systems & LLMs",
     code: "INFERENCE_03",
     items: [
-      { tool: "vLLM", description: "Continuous batching, PagedAttention, multi-GPU LLM serving", flag: "Primary tool" },
+      { tool: "vLLM", description: "Continuous batching, PagedAttention, low-latency LLM serving", flag: "Primary tool" },
       { tool: "Qwen2.5-7B (GPTQ-Int4)", description: "Ultra-fast instruction following & JSON tool calling", flag: "Primary tool" },
       { tool: "Triton Inference Server", description: "Dynamic model batching & concurrent model orchestration", flag: "In production" },
       { tool: "Qdrant Vector DB", description: "Collection-isolated multi-tenant dense vector search & RAG", flag: "Primary tool" },
@@ -649,45 +649,45 @@ export const RECOGNITIONS: RecognitionItem[] = [
   {
     title: "B.Tech in Computer Science & Engineering",
     subtitle: "Greater Noida Institute of Technology (GNIOT), AKTU",
-    period: "2022 - 2026",
-    badge: "SGPA: 8.25 // FIRST_CLASS",
+    period: "Oct 2022 - Jun 2026",
+    badge: "FIRST_DIVISION",
     details:
-      "Specialization in Data Science & Machine Learning. Graduating First Division with deep focus on systems programming, data structures, and applied AI infrastructure.",
+      "First Division overall with specialization in Data Science, focusing on systems programming, data structures, and applied AI infrastructure.",
   },
   {
     title: "Sarvam CODE Beta Tester",
     subtitle: "Sarvam AI EPOCH Program (2026)",
     period: "2026",
-    badge: "SECURITY_AND_QA",
+    badge: "BETA_TESTING // QA",
     details:
-      "Selected as specialized Beta Tester for Sarvam CODE CLI under Sarvam AI's EPOCH initiative. Executed rigorous multi-session stress testing, isolated 4 reproducible bug classes including 2 critical trust-affecting failures, and provided structured reproduction reports and fix patches.",
+      "Selected as Beta Tester for Sarvam CODE under Sarvam AI's EPOCH program (2026). Executed multi-session stress testing, isolated 4 reproducible bug classes including 2 critical trust-affecting failures, and wrote structured reproduction reports.",
   },
 ];
 
 export const COMPETITIONS: CompetitionItem[] = [
   {
     title: "Google Hackathon",
-    meta: "AI Career Advisory Engine",
+    meta: "AI Career Advisory System",
     category: "HACKATHON",
-    description: "Architected dynamic skill-to-career trajectory recommendation graphs using graph neural structures.",
+    description: "Built an AI-based career advisory system using dynamic skill mapping to match user skills and intent to career paths.",
   },
   {
     title: "Smart India Hackathon (SIH 2024)",
-    meta: "National Level Finalist",
+    meta: "Participated",
     category: "NATIONAL_HACKATHON",
-    description: "Built scalable computational solutions addressing complex real-world distributed challenges in health telemetry.",
+    description: "Built scalable computational solutions addressing complex real-world challenges in healthcare and education.",
   },
   {
     title: "The Big Biz Theory 2025",
     meta: "IIT Madras & TRAYA Innovation Summit",
     category: "INNOVATION_SUMMIT",
-    description: "Defended commercial viability and technical scalability for computer vision diagnostic pipelines.",
+    description: "Presented commercial strategy and technical scalability for applied health telemetry.",
   },
   {
-    title: "Technical Design & Branding Head",
+    title: "Design & Marketing Head",
     meta: "Manan Club, GNIOT",
     category: "LEADERSHIP",
-    description: "Directed branding, visual communications, and technical execution for college hackathons and engineering societies.",
+    description: "Led branding, visual communications, and marketing initiatives for Manan Club at GNIOT.",
   },
 ];
 
@@ -727,7 +727,7 @@ export const CERTIFICATES_DATA: CertificateItem[] = [
     pdfFileName: "Big Bizz Theory [traya and unstop].pdf",
     previewFileName: "Big Bizz Theory [traya and unstop].webp",
     badge: "IIT_MADRAS",
-    description: "Commercial strategy and technical viability defense for medical telemetry.",
+    description: "Commercial strategy and technical presentation for applied health telemetry.",
   },
 
   // 3. Tata Job Simulation

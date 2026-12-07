@@ -67,7 +67,7 @@ export function RecognitionSection() {
             Greater Noida Institute of Technology (GNIOT), AKTU &middot; 2022 - 2026
           </p>
           <p className="recognition-card__meta">
-            First Division &middot; Final Semester SGPA 8.25 &middot; Data Science Specialization
+            First Division overall &middot; Data Science Specialization
           </p>
         </motion.div>
 
@@ -89,10 +89,9 @@ export function RecognitionSection() {
           </p>
           <p className="recognition-card__desc">
             Selected as a Beta Tester for Sarvam CODE under Sarvam AI&apos;s EPOCH program (2026).
-            Conducted structured multi-session testing of the agentic coding CLI, identifying four
-            reproducible bug classes including two critical trust-affecting failures. Isolated a
-            model-dependent failure through controlled A/B testing and documented reproduction steps,
-            root-cause hypotheses, and fix directions in a structured report for the product team.
+            Conducted structured multi-session stress testing of the agentic coding CLI, isolating
+            four reproducible bug classes including two critical trust-affecting failures, and
+            writing structured reproduction reports for the product team.
           </p>
         </motion.div>
       </div>
