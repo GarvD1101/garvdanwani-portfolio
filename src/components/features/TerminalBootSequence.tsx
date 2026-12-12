@@ -46,7 +46,7 @@ export function TerminalBootSequence() {
         />
         <TerminalLine
           prefix="AFFILIATION >"
-          text="Role: Founding AI Systems Engineer (1 of 5) @ Project No. 21 (Govt-incubated Healthtech)..."
+          text="Role: Founding AI Engineer and Researcher @ Project No. 21 (Govt-incubated Healthtech)..."
           delay={1.2}
           speed={10}
         />

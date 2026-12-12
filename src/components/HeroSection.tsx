@@ -19,10 +19,10 @@ export function HeroSection() {
           </p>
 
           <p className="hero__statement">
-            He builds production AI, not proof-of-concepts. One of five founding
-            engineers at Project No. 21, a government-incubated health-tech
-            startup, where he owns systems end-to-end - from model selection
-            and latency optimization to infrastructure and regulatory readiness.
+            He builds production AI, not proof-of-concepts. Founding AI Engineer and Researcher
+            at Project No. 21, a government-incubated health-tech startup, where he owns
+            systems end-to-end - from model selection and latency optimization to
+            infrastructure and regulatory readiness.
           </p>
         </div>
 

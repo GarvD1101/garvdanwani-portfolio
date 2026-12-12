@@ -84,7 +84,7 @@ export function SidebarNav() {
               AI SYSTEMS ENGINEER
             </div>
             <div className="text-[10px] text-[#FF7E00] leading-tight mt-0.5">
-              FOUNDING TEAM (1 OF 5) @ NO. 21
+              FOUNDING AI ENGINEER AND RESEARCHER @ PROJECT NO. 21
             </div>
           </div>
         </div>
@@ -183,6 +183,16 @@ export function SidebarNav() {
               // TELEMETRY_LAYERS
             </div>
             <ul className="space-y-0.5 text-[11px]">
+              <li>
+                <Link
+                  href="/#research"
+                  onClick={() => setMobileMenuOpen(false)}
+                  aria-label="Navigate to Research and AI Safety section"
+                  className="block px-2.5 py-1 text-gray-400 hover:text-[#FF7E00] hover:translate-x-1 transition-all focus-visible:outline-none focus-visible:text-[#FF7E00]"
+                >
+                  &gt; RESEARCH
+                </Link>
+              </li>
               <li>
                 <Link
                   href="/#systems-detour"

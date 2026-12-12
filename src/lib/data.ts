@@ -109,7 +109,7 @@ export const SYSTEM_METADATA = {
   engineer: "GARV DANWANI",
   callsign: "SYSTEM_MONITOR // PROD_NODE_01",
   role: "AI Systems Engineer · Real-Time Infrastructure",
-  currentRole: "Founding Engineer (1 of 5) @ Project No. 21",
+  currentRole: "Founding AI Engineer and Researcher @ Project No. 21",
   status: "SYSTEMS_OPERATIONAL",
   location: "New Delhi, IN [28.6139° N, 77.2090° E]",
   nodeUptime: "99.98%",
@@ -120,7 +120,7 @@ export const SYSTEM_METADATA = {
     "Garv didn't start in systems engineering. He started in data science - models, notebooks, loss curves, the typical path into AI.",
     "The deeper he went, the clearer the bottleneck became: the models that change outcomes aren't just the theoretically clever ones; they are the ones that run deterministically, sub-second, and reliably for real users under unstable network conditions.",
     "He made a deliberate detour into backend infrastructure, WebRTC media servers, GPU inference batching, and low-level signal processing.",
-    "Today, as a founding engineer at a government-incubated healthtech venture (Project No. 21), he owns systems end-to-end: from camera sensor ingestion to preparing for the next stage in CDSCO regulatory compliance."
+    "Today, as Founding AI Engineer and Researcher at a government-incubated healthtech venture (Project No. 21), he owns systems end-to-end: from camera sensor ingestion to preparing for the next stage in CDSCO regulatory compliance."
   ],
 };
 
@@ -626,19 +626,19 @@ export const TECH_STACK: StackCategory[] = [
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
-    role: "AI & ML Systems Engineer (Founding Team - 1 of 5)",
+    role: "Founding AI Engineer and Researcher",
     organization: "Project No. 21 (Govt-Incubated HealthTech)",
     period: "Jan 2026 - Present",
     location: "New Delhi, India",
-    tag: "FOUNDING_ENGINEER",
+    tag: "FOUNDING_AI_RESEARCH",
     details: [
-      "One of five founding team engineers at a high-velocity government-incubated health-tech startup.",
+      "Founding AI Engineer and Researcher at a high-velocity government-incubated health-tech startup.",
       "Engineered contactless cardiovascular vitals pipeline using rPPG (remote photoplethysmography) to extract pulse waveforms from standard RGB cameras, achieving ~28% gain in signal stability.",
       "Architected carrier-grade real-time Voice AI conversational pipeline streaming over carrier PSTN telephony and WebRTC with sub-second turn latency.",
       "Hardening the physiological telemetry pipeline and audit logs as the next stage advances toward CDSCO regulatory compliance.",
     ],
     metrics: [
-      { label: "TEAM_SIZE", value: "1 of 5 Engineers" },
+      { label: "ROLE_FOCUS", value: "Founding AI & Research" },
       { label: "NEXT_STAGE", value: "CDSCO Regulatory" },
       { label: "SYSTEM_IMPACT", value: "Real-Time Health AI" },
     ],

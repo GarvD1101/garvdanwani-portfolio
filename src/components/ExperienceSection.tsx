@@ -50,13 +50,13 @@ export function ExperienceSection() {
               : { duration: 0.35, delay: 0.15, ease: [0.25, 0.46, 0.45, 0.94] }
           }
         >
-          <h3 className="experience-card__role">AI &amp; ML Engineer</h3>
+          <h3 className="experience-card__role">Founding AI Engineer and Researcher</h3>
           <p className="experience-card__company">Project No. 21</p>
           <p className="experience-card__meta">
-            Full-Time &middot; New Delhi &middot; Jan 2026 - Present &middot; Founding Team (1 of 5)
+            Full-Time &middot; New Delhi &middot; Jan 2026 - Present
           </p>
           <p className="experience-card__desc">
-            Founding team engineer (1 of 5) at a government-incubated health-tech startup.
+            Founding AI Engineer and Researcher at a government-incubated health-tech startup.
             Owning end-to-end technical execution across computer vision, contactless
             physiological monitoring (rPPG), low-latency voice AI pipelines over WebRTC,
             and advancing toward the next stage in CDSCO regulatory compliance.
