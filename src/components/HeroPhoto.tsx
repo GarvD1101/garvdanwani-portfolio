@@ -28,7 +28,7 @@ export function HeroPhoto() {
       >
         <Image
           src="/photo.png"
-          alt="Garv Danwani - AI Systems Engineer"
+          alt="Garv Danwani - AI Researcher"
           width={180}
           height={180}
           className="hero__photo"

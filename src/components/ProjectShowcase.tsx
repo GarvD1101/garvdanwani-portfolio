@@ -45,14 +45,6 @@ const PROJECTS: Project[] = [
     metric: "Predictive gap analysis models",
     href: "/work/learning-system",
   },
-  {
-    title: "Financial Automation Platform Interface",
-    tag: "Frontend Architecture",
-    description:
-      "High-performance frontend architecture for enterprise financial document workflows, with modular component-level rendering and state management.",
-    metric: "Component-level rendering optimization",
-    href: "/work/financial-platform",
-  },
 ];
 
 function StackedProjectCard({

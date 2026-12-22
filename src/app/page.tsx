@@ -9,6 +9,7 @@ import { DiagnosticStackTable } from "@/components/features/DiagnosticStackTable
 import { AcademicRecognition } from "@/components/features/AcademicRecognition";
 import { CertificatesBentoGrid } from "@/components/features/CertificatesBentoGrid";
 import { ContactEndpoints } from "@/components/features/ContactEndpoints";
+import { ResearchAISafety } from "@/components/features/ResearchAISafety";
 import { SYSTEM_METADATA } from "@/lib/data";
 
 export default function Home() {
@@ -26,9 +27,9 @@ export default function Home() {
           </div>
 
           <div className="flex items-center gap-3 text-[11px] text-gray-500">
-            <span>ROLE: FOUNDING_ENG_01_OF_05</span>
+            <span>ROLE: FOUNDING_AI_ENGINEER</span>
             <span className="px-2 py-0.5 border border-[#FF7E00]/40 text-[#FF7E00] bg-[#121004]">
-              [PROJECT_NO_21]
+              [BWELL_HEALTHTECH]
             </span>
           </div>
         </div>
@@ -45,9 +46,13 @@ export default function Home() {
           </h1>
 
           <p className="text-sm md:text-lg text-gray-400 font-sans max-w-3xl leading-relaxed pt-1">
-            AI Systems Engineer building real-time production infrastructure across low-latency
+            AI Researcher building real-time production infrastructure across low-latency
             multilingual Voice AI, computer vision physiological telemetry (rPPG), and GPU-accelerated
             inference pipelines that survive 2 AM production loads.
+          </p>
+
+          <p className="text-xs md:text-sm text-gray-300 font-sans max-w-3xl leading-relaxed border-l-2 border-[#FF7E00] pl-3">
+            Research focus: reliability of AI evaluators and controllability of LLM agents in sensitive settings.
           </p>
 
           <div className="flex flex-wrap gap-2 pt-2">
@@ -102,7 +107,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ─── 2. Real-Time Telemetry Visualizers (Live Oscilloscope & Latency Waterfall) ─── */}
+      {/* ─── 2. Research & AI Safety Bento Grid ─── */}
+      <ResearchAISafety />
+
+      {/* ─── 3. Real-Time Telemetry Visualizers (Live Oscilloscope & Latency Waterfall) ─── */}
       <section id="live-telemetry" className="scroll-mt-8 space-y-4">
         <div className="flex flex-wrap items-center justify-between border-b border-gray-800 pb-2 gap-2 text-xs">
           <div className="flex items-center gap-2 text-gray-400">

@@ -115,7 +115,7 @@ const STACK_GROUPS: StackCategory[] = [
       },
       {
         tool: "Random Forest",
-        description: "Physiological proxy estimation (blood pressure, glucose trends)",
+        description: "Research target (not yet validated): physiological proxy estimation (blood pressure, glucose, hemoglobin)",
         flag: "Primary tool",
       },
       {

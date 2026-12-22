@@ -48,8 +48,6 @@ export function ProjectDataView({ project }: ProjectDataViewProps) {
             className={`px-2 py-0.5 border text-[11px] font-bold ${
               project.slug === "voice-ai"
                 ? "border-[#00FF41]/40 bg-[#001708] text-[#00FF41]"
-                : project.slug === "financial-platform"
-                ? "border-zinc-800 bg-[#0c0c0c] text-zinc-500"
                 : "border-[#FF7E00]/60 bg-[#171300] text-[#FF7E00]"
             }`}
           >
@@ -94,6 +92,40 @@ export function ProjectDataView({ project }: ProjectDataViewProps) {
           </div>
         )}
       </div>
+
+      {project.slug === "learning-system" && (
+        <div className="border border-[#00FF41]/40 bg-[#001407] p-5 relative space-y-2.5">
+          <div className="absolute top-0 right-0 h-2 w-2 border-t border-r border-[#00FF41]" />
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div className="flex items-center gap-2">
+              <span className="h-2 w-2 bg-[#00FF41]" />
+              <span className="text-[#00FF41] font-bold tracking-wider uppercase">
+                PUBLISHED_RESEARCH
+              </span>
+            </div>
+            <span className="px-2 py-0.5 border border-[#00FF41]/40 bg-black text-[#00FF41] text-[10px] font-bold uppercase">
+              PEER_REVIEWED // DEC 2025
+            </span>
+          </div>
+          <p className="font-sans text-xs md:text-sm text-gray-200 leading-relaxed">
+            Published as AspireNextGen: An Explainable AI-Powered Personalized Career and Skill
+            Recommendation System. IRE Journals, Volume 9, Issue 6, Dec 2025. Co-authored with Niyaz
+            Ahmed.
+          </p>
+          <div>
+            <a
+              href="https://doi.org/10.64388/IREV9I6-1713212"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open published AspireNextGen paper DOI in a new tab"
+              className="inline-flex items-center gap-1.5 text-xs text-[#FF7E00] hover:text-white border border-[#FF7E00]/40 bg-black px-2.5 py-1 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#FF7E00]"
+            >
+              <span>DOI: https://doi.org/10.64388/IREV9I6-1713212</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+      )}
 
       {/* ─── 2. Telemetry Row: MetricBlocks in CSS Grid ─── */}
       <div>

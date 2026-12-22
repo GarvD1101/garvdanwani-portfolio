@@ -138,7 +138,7 @@ export function VoiceAITopology() {
             </div>
             <div className="pt-2 border-t border-cyan-950 flex items-center justify-between text-[10px] text-cyan-400">
               <span>PATH: DIRECT CACHE</span>
-              <span>~450–600ms</span>
+              <span>643ms</span>
             </div>
           </div>
 

@@ -33,9 +33,12 @@ export function ContactEndpoints() {
           <h2 className="text-xl md:text-2xl font-sans font-bold text-white mb-2">
             Open for Select AI Systems Roles &amp; Engineering Consultations
           </h2>
-          <p className="font-sans text-xs md:text-sm text-gray-400 leading-relaxed mb-6">
+          <p className="font-sans text-xs md:text-sm text-gray-400 leading-relaxed mb-3">
             Available for technical discussions regarding low-latency Voice AI pipelines, WebRTC media servers,
             computer vision physiological telemetry (rPPG), and production inference infrastructure.
+          </p>
+          <p className="font-sans text-xs md:text-sm text-gray-300 leading-relaxed mb-6">
+            Open to research internships and collaboration (AI evaluation and safety).
           </p>
 
           {/* Endpoints Table */}

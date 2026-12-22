@@ -4,11 +4,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.garvdanwani.com';
   const routes = [
     '',
+    '/research/ai-judge-reliability',
+    '/research/pronunciation-eval',
     '/voice-ai',
     '/rppg-health',
     '/omniflix',
     '/learning-system',
-    '/financial-platform',
     '/contact',
   ];
 

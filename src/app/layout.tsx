@@ -9,16 +9,16 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.garvdanwani.com"),
   title: {
-    default: "Garv Danwani | AI Systems Engineer",
+    default: "Garv Danwani | AI Researcher",
     template: "%s | Garv Danwani",
   },
   description:
-    "AI Systems Engineer building real-time production infrastructure across low-latency Voice AI, rPPG physiological telemetry, and GPU-accelerated inference pipelines.",
+    "AI Researcher building real-time production infrastructure across low-latency Voice AI, rPPG physiological telemetry, and GPU-accelerated inference pipelines.",
   alternates: {
     canonical: "./",
   },
   openGraph: {
-    title: "Garv Danwani | AI Systems Engineer",
+    title: "Garv Danwani | AI Researcher",
     description:
       "Real-time production infrastructure, low-latency multilingual Voice AI, and computer vision telemetry.",
     url: "https://www.garvdanwani.com",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Garv Danwani | AI Systems Engineer",
+    title: "Garv Danwani | AI Researcher",
     description:
-      "AI Systems Engineer building real-time infrastructure that survives 2 AM production loads.",
+      "AI Researcher building real-time infrastructure that survives 2 AM production loads.",
   },
 };
 

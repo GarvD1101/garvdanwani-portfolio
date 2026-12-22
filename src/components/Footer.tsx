@@ -35,7 +35,7 @@ export function Footer() {
         </li>
       </ul>
       <p className="footer__copyright">
-        &copy; 2026 Garv Danwani &middot; AI Systems Engineer &middot; Production Systems
+        &copy; 2026 Garv Danwani &middot; AI Researcher &middot; Open to research internships and collaboration (AI evaluation and safety)
       </p>
     </footer>
   );
