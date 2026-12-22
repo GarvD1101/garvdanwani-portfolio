@@ -81,10 +81,10 @@ export function SidebarNav() {
               {SYSTEM_METADATA.engineer}
             </div>
             <div className="text-[10px] text-gray-500 leading-tight mt-0.5">
-              AI SYSTEMS ENGINEER
+              AI RESEARCHER
             </div>
             <div className="text-[10px] text-[#FF7E00] leading-tight mt-0.5">
-              FOUNDING AI ENGINEER AND RESEARCHER @ PROJECT NO. 21
+              FOUNDING AI ENGINEER @ BWELL HEALTHTECH
             </div>
           </div>
         </div>
@@ -217,7 +217,7 @@ export function SidebarNav() {
                   onClick={() => setMobileMenuOpen(false)}
                   className="block px-2.5 py-1 text-gray-400 hover:text-[#FF7E00] hover:translate-x-1 transition-all"
                 >
-                  &gt; FOUNDING_ENGINEER
+                  &gt; FOUNDING_AI_ENGINEER
                 </Link>
               </li>
               <li>

@@ -27,9 +27,9 @@ export default function Home() {
           </div>
 
           <div className="flex items-center gap-3 text-[11px] text-gray-500">
-            <span>ROLE: FOUNDING_AI_ENGINEER_AND_RESEARCHER</span>
+            <span>ROLE: FOUNDING_AI_ENGINEER</span>
             <span className="px-2 py-0.5 border border-[#FF7E00]/40 text-[#FF7E00] bg-[#121004]">
-              [PROJECT_NO_21]
+              [BWELL_HEALTHTECH]
             </span>
           </div>
         </div>
@@ -46,7 +46,7 @@ export default function Home() {
           </h1>
 
           <p className="text-sm md:text-lg text-gray-400 font-sans max-w-3xl leading-relaxed pt-1">
-            AI Systems Engineer building real-time production infrastructure across low-latency
+            AI Researcher building real-time production infrastructure across low-latency
             multilingual Voice AI, computer vision physiological telemetry (rPPG), and GPU-accelerated
             inference pipelines that survive 2 AM production loads.
           </p>

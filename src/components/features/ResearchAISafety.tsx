@@ -362,7 +362,7 @@ export function ResearchAISafety() {
                 SAFETY_IN_PRODUCTION
               </span>
               <span className="text-gray-500 hidden sm:inline">
-                [PROJECT NO. 21 VOICE AI]
+                [BWELL HEALTHTECH VOICE AI]
               </span>
             </div>
             <span className="px-2 py-0.5 border border-[#00FF41]/40 bg-[#001708] text-[#00FF41] text-[10px] font-bold uppercase tracking-wider">

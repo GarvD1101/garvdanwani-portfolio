@@ -48,8 +48,6 @@ export function ProjectDataView({ project }: ProjectDataViewProps) {
             className={`px-2 py-0.5 border text-[11px] font-bold ${
               project.slug === "voice-ai"
                 ? "border-[#00FF41]/40 bg-[#001708] text-[#00FF41]"
-                : project.slug === "financial-platform"
-                ? "border-zinc-800 bg-[#0c0c0c] text-zinc-500"
                 : "border-[#FF7E00]/60 bg-[#171300] text-[#FF7E00]"
             }`}
           >

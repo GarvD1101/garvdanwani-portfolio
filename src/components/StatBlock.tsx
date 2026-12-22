@@ -14,9 +14,6 @@ function AnimatedCounter({ value, duration = 1.2 }: { value: string; duration?: 
   if (value === "80%+") {
     return <NumberTicker target={80} suffix="%+" isInView={isInView} shouldReduceMotion={shouldReduceMotion} />;
   }
-  if (value === "1 of 5") {
-    return <NumberTicker target={1} suffix=" of 5" isInView={isInView} shouldReduceMotion={shouldReduceMotion} />;
-  }
 
   // Text values (e.g. CDSCO, 2.4s avg)
   return (
@@ -84,7 +81,7 @@ interface MetricItem {
 
 const METRICS: MetricItem[] = [
   { value: "80%+", label: "Latency reduction", hasRing: true },
-  { value: "Founding", label: "AI Engineer & Researcher" },
+  { value: "Founding", label: "AI Engineer" },
   { value: "CDSCO", label: "Next stage regulatory" },
   { value: "avg. 2.4s", label: "End-to-end response time" },
 ];

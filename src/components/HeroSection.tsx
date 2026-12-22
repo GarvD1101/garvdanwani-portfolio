@@ -15,12 +15,12 @@ export function HeroSection() {
           </h1>
 
           <p className="hero__byline">
-            Garv Danwani - AI Systems Engineer &middot; Computer Vision &amp; Voice AI
+            Garv Danwani - AI Researcher &middot; Computer Vision &amp; Voice AI
           </p>
 
           <p className="hero__statement">
-            He builds production AI, not proof-of-concepts. Founding AI Engineer and Researcher
-            at Project No. 21, a government-incubated health-tech startup, where he owns
+            He builds production AI, not proof-of-concepts. Founding AI Engineer
+            at BWell HealthTech, a government-incubated health-tech startup, where he owns
             systems end-to-end - from model selection and latency optimization to
             infrastructure and regulatory readiness.
           </p>
@@ -40,7 +40,7 @@ export function HeroSection() {
           >
             <Image
               src="/photo.png"
-              alt="Garv Danwani - AI Systems Engineer"
+              alt="Garv Danwani - AI Researcher"
               width={180}
               height={180}
               className="hero__photo-img"

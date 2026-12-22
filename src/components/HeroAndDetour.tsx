@@ -143,7 +143,7 @@ export function HeroAndDetour() {
           >
             <Image
               src="/photo.png"
-              alt="Garv Danwani - AI Systems Engineer"
+              alt="Garv Danwani - AI Researcher"
               width={180}
               height={180}
               className="hero-centered__photo-img"
@@ -154,7 +154,7 @@ export function HeroAndDetour() {
 
         {/* Name and Title Byline: Part of the Landing Hero on parchment */}
         <p className="hero-centered__byline">
-          Garv Danwani - AI Systems Engineer &middot; Computer Vision &amp; Voice AI
+          Garv Danwani - AI Researcher &middot; Computer Vision &amp; Voice AI
         </p>
       </section>
 
@@ -208,8 +208,8 @@ export function HeroAndDetour() {
             {/* Lower Section: Paragraph 2 & Focus Tags span full editorial width */}
             <div className="detour-lower-full">
               <p>
-                That detour is why Project No. 21 works the way it does. He
-                didn&apos;t just bring machine learning to a founding engineering
+                That detour is why BWell HealthTech works the way it does. He
+                didn&apos;t just bring machine learning to a Founding AI Engineer
                 seat - he brought a builder&apos;s instinct for the whole
                 pipeline: computer vision running rPPG signal extraction, a voice
                 AI stack streaming over WebRTC, and the frontend and backend wiring

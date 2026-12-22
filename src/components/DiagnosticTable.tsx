@@ -122,7 +122,7 @@ const DIAGNOSTIC_DATA: DiagnosticRow[] = [
   {
     test: "Random Forest",
     category: "Machine Learning",
-    result: "Physiological proxy estimation (BP, glucose trends)",
+    result: "Research target (not yet validated): BP, glucose & hemoglobin exploration",
     referenceRange: "Nonlinear biometric regression",
     flag: "Primary tool",
   },

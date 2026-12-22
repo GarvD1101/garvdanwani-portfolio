@@ -10,7 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/rppg-health',
     '/omniflix',
     '/learning-system',
-    '/financial-platform',
     '/contact',
   ];
 

@@ -43,8 +43,6 @@ export function ProjectsBentoGrid() {
                     className={`px-2 py-0.5 border text-[10px] font-bold ${
                       proj.slug === "voice-ai"
                         ? "border-[#00FF41]/40 bg-[#001708] text-[#00FF41]"
-                        : proj.slug === "financial-platform"
-                        ? "border-zinc-800 bg-[#0c0c0c] text-zinc-500"
                         : "border-[#FF7E00]/40 bg-[#121004] text-[#FF7E00]"
                     }`}
                   >
